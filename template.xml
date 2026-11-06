@@ -66,6 +66,12 @@
 			C
 		</text>
 	</g>
+	<g id="_cs">
+		<circle cx="6" cy="10" r="4" fill="#7355DD"/>
+		<text x="18" y="14" font-family="Segoe UI, Arial" font-size="12" fill="#EBEBE0" font-weight="400">
+			C#
+		</text>
+	</g>
 	<g id="_cpp">
 		<circle cx="6" cy="10" r="4" fill="#F34B7D"/>
 		<text x="18" y="14" font-family="Segoe UI, Arial" font-size="12" fill="#EBEBE0" font-weight="400">
